@@ -1,4 +1,5 @@
-# Shire Reckoning Plugin
+# Shire Reckoning
+## A WordPress Plugin for Hobbits with Blogging Habits
 In the summer of 1999 I embarked on yet another re-read of J.R.R. Tolkien’s _The Lord of the Rings_. For reasons unknown during that read-through I became incredibly enamored of the Hobbit calendar and how it worked. It occurred to me that I could write a simple BASIC program to take any modern date and render the date according to the Hobbit calendar. The end result wasn’t the most elegant program in the world, but it did what it needed to do.
 
 Flash forward a few years. I’d begun my personal website, switched from GreyMatter to WordPress in 2004, and I saw that people were doing interesting things with plugins for the WordPress platform. I wondered, _Could I write a plug-in to pull a date from the WordPress database and give the date according to Shire Reckoning?_ I went out, bought a book on PHP, and after about an hour’s worth of work I had created my first WordPress plug-in, Shire Reckoning. Two years later, I created a sidebar widgets version.
